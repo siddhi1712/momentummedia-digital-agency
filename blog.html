@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momentumm Media Blog</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+        <script src="/index.js"></script>
+
+</head>
+
+<body>
+
+    <!-- CURSOR -->
+    <div class="blog-cursor"></div>
+    <div class="blog-cursor-follower"></div>
+   <header id="header">
+    <div class="logo">Momentum</div>
+    <nav id="nav">
+        <a href="/index.html">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/blog.html">Blog</a>
+        <a href="/service.html">Services</a>
+        <a href="/contact.html">Contact</a>
+    </nav>
+   <div class="btn"> <a href="/contact.html" style="text-decoration: none ; color: #000;">Start Project</a></div>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+</header>
+    <!-- HEADER -->
+    <!-- blog-hero -->
+    <section class="blog-hero">
+        <h1>Insights, Design Trends & Digital Growth</h1>
+        <p>Explore expert insights on branding, design, marketing, and digital growth from the Momentumm Media team.</p>
+        <div class="blob-extra"></div>
+    </section>
+
+    <!-- BLOG SECTION -->
+    <section class="blog-section">
+        <h2 class="section-title">Latest Articles</h2>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <img src="/images/social-media-manage.jfif">
+                <div class="blog-content">
+                    <h3>How Branding Builds Trust Online</h3>
+                    <p>Discover how a powerful brand identity helps businesses stand out in the digital world.</p><a
+                        class="read-btn">Read Article</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="/images/digital marketing.jfif">
+                <div class="blog-content">
+                    <h3>Modern Website Design Trends</h3>
+                    <p>Explore the design trends that are shaping modern websites in 2026.</p><a class="read-btn">Read
+                        Article</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="/images/web devlopment.jfif">
+                <div class="blog-content">
+                    <h3>How Digital Marketing Drives Growth</h3>
+                    <p>Learn how data-driven marketing campaigns accelerate business growth.</p><a class="read-btn">Read
+                        Article</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="/images/design-metters.jpg">
+                <div class="blog-content">
+                    <h3>Why Good Design Matters</h3>
+                    <p>Great design improves user experience and increases brand credibility.</p><a
+                        class="read-btn">Read Article</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="/images/Website Design.jfif">
+                <div class="blog-content">
+                    <h3>Social Media Growth Strategies</h3>
+                    <p>Smart social media strategies that help brands grow their audience.</p><a class="read-btn">Read
+                        Article</a>
+                </div>
+            </div>
+            <div class="blog-card">
+                <img src="/images/fe42de32149b62db71a04cacce84466b.jpg">
+                <div class="blog-content">
+                    <h3>Creative Content Marketing</h3>
+                    <p>Why storytelling and creative content marketing are essential for brands.</p><a
+                        class="read-btn">Read Article</a>
+                </div>
+            </div>
+        </div>
+        <div class="load"><button onclick="loadMore()">Load More Articles</button></div>
+    </section>
+
+    <!-- VIDEO SECTION -->
+  <section class="video-section" style="padding:40px 20px;">
+
+    <h2 class="section-title" style="text-align:center; margin-bottom:30px;">
+        Marketing & Design Videos
+    </h2>
+
+    <div class="video-grid"
+        style="
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+        gap:20px;
+    ">
+
+        <!-- Video 1 -->
+        <video autoplay muted loop playsinline
+            style="
+            width:100%;
+            height:clamp(200px, 40vw, 500px);
+            object-fit:cover;
+            border-radius:12px;
+        ">
+            <source src="/images/promo-1 (4).mp4" type="video/mp4">
+        </video>
+
+        <!-- Video 2 -->
+        <video autoplay muted loop playsinline
+            style="
+            width:100%;
+            height:clamp(200px, 40vw, 500px);
+            object-fit:cover;
+            border-radius:12px;
+        ">
+            <source src="/images/promo-1 (2).mp4" type="video/mp4">
+        </video>
+
+        <!-- Video 3 -->
+        <video autoplay muted loop playsinline
+            style="
+            width:100%;
+            height:clamp(200px, 40vw, 500px);
+            object-fit:cover;
+            border-radius:12px;
+        ">
+            <source src="/images/promo-1 (3).mp4" type="video/mp4">
+        </video>
+
+        <!-- Video 4 -->
+        <video autoplay muted loop playsinline
+            style="
+            width:100%;
+            height:clamp(200px, 40vw, 500px);
+            object-fit:cover;
+            border-radius:12px;
+        ">
+            <source src="/images/promo-1 (1).mp4" type="video/mp4">
+        </video>
+
+    </div>
+
+</section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-col">
+                <h3>Momentumm Media</h3>
+                <p>
+                    Creative performance agency helping brands grow
+                    through design, strategy and digital marketing.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/about.html">About</a></li>
+                    <li><a href="/service.html">Services</a></li>
+                    <li><a href="/blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="/contact.html">Brand Strategy</a></li>
+                    <li><a href="/contact.html">Web Design</a></li>
+                    <li><a href="/contact.html">Marketing</a></li>
+                    <li><a href="/contact.html">SEO</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p>Ahmedabad, Gujarat</p>
+                <p>+91 94082 66131</p>
+                <p>momentummmediaofficial@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Momentumm Media — All rights reserved</p>
+        </div>
+
+    </footer>
+
+    <script>
+        // CUSTOM CURSOR
+        const cursor = document.querySelector(".blog-cursor");
+        const follower = document.querySelector(".blog-cursor-follower");
+        document.addEventListener("mousemove", e => {
+            cursor.style.left = e.clientX + "px";
+            cursor.style.top = e.clientY + "px";
+            setTimeout(() => { follower.style.left = e.clientX + "px"; follower.style.top = e.clientY + "px"; }, 40);
+        });
+
+        // SCROLL ANIMATION FOR BLOG CARDS
+        const cards = document.querySelectorAll(".blog-card");
+        window.addEventListener("scroll", () => {
+            cards.forEach(card => {
+                const top = card.getBoundingClientRect().top;
+                if (top < window.innerHeight - 100) { card.classList.add("show"); }
+            });
+        });
+
+        // LOAD MORE
+        function loadMore() { alert("More blog posts will be loaded soon!"); }
+    </script>
+
+</body>
+
+</html>
